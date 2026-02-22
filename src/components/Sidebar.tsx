@@ -127,7 +127,7 @@ const Sidebar = () => {
           <div className="mt-6">
             <Button className="w-full" variant="outline" size="sm" asChild>
               <a
-                href="https://drive.google.com/file/d/1UOWVv8GlyS3iEbuISvwBG_qMppeRnXoy/view?usp=sharing"
+                href="https://drive.google.com/drive/folders/19jdqkim52BHK_Zpqu3sR20mrrbt0xRmT?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2"
