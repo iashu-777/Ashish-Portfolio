@@ -106,6 +106,33 @@
 }
 
 @layer components {
+
+  .sidebar-layout {
+    @apply flex h-screen overflow-hidden;
+  }
+
+  /* Sidebar ki main class */
+  .sidebar-resizable {
+    @apply relative h-full flex flex-col border-r border-sidebar-border bg-sidebar-background;
+    /* Taaki text widen hone par truncate na ho ya properly handle ho */
+    min-width: 200px; 
+    max-width: 600px;
+  }
+
+  /* Yeh hai vo resizer handle jahan cursor change hoga */
+  .resizer-handle {
+    @apply absolute top-0 right-0 w-1 h-full cursor-col-resize transition-colors duration-200;
+    /* Hover karne par halki line dikhegi */
+    &:hover {
+      @apply bg-sidebar-primary/30;
+    }
+  }
+
+  /* User Name ke liye (taaki widen karne par "..." hat jaye) */
+  .sidebar-user-name {
+    @apply truncate whitespace-nowrap overflow-hidden font-semibold;
+  }
+
   .nav-link {
     @apply flex items-center gap-2 px-3 py-2 rounded-md transition-all duration-300 hover:bg-sidebar-accent text-sm;
   }

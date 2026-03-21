@@ -69,13 +69,13 @@ const Sidebar = () => {
             >
               <img
                 src={profileImageSrc}
-                alt="Ashish Kumar Gupta"
+                alt="Ashish K. Gupta"
                 className="w-full h-full object-cover"
                 loading="eager"
               />
             </div>
             <div className="min-w-0">
-              <h3 className="font-bold text-base truncate">Ashish Kumar Gupta</h3>
+              <h3 className="font-bold text-base truncate">Ashish K. Gupta</h3>
               <p className="text-xs text-muted-foreground truncate">
                 Software Developer
               </p>
