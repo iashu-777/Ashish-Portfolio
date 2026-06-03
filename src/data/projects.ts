@@ -40,7 +40,7 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    title: "DungeonEscape",
+    title: "Dungeon Escape",
     description:
       "Puzzle-based Unreal Engine level where players solve item-placement challenges to escape a dungeon, built using C++ with structured interaction and trigger-based mechanics.",
     image:
