@@ -50,6 +50,44 @@ export const projects: Project[] = [
       "Dungeon Escape is a 3D puzzle level developed in Unreal Engine using C++. Players explore the environment, collect items, and place them correctly to unlock progression. The project includes trigger-based pressure plates, structured player interaction systems, collectible mechanics, and atmospheric lighting design. Gameplay logic was built using arrays and OOP principles to ensure clean, condition-based interactions. Through debugging interaction issues and visibility states, I strengthened my understanding of real-time systems, C++ architecture, and object-oriented design inside a working game environment.",
     liveUrl: "https://www.linkedin.com/posts/ashish-kumar-gupta-linked-in_gamedevelopment-unrealengine-cplusplus-activity-7427730698125430784-HL0O?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEnrJ1ABFBj3x3dYQJcezqaHMLExn9AG8xI",
   },
+    {
+    id: 4,
+    title: "Battle Blaster",
+    description:
+"A 3D tank combat game built in Unreal Engine using C++, featuring AI-driven enemy towers, projectile combat, reusable gameplay systems, and polished visual feedback.",
+    image:
+      "https://media.fab.com/image_previews/gallery_images/e5c4365c-3639-43da-bfc7-2d9360b92d62/5096d3d4-d510-4aa4-9160-0e000367f245.jpg",
+    
+  technologies: [
+    "Unreal Engine 5",
+    "Visual Studio 2022",
+    "C++",
+    "Blueprints",
+    "Git",
+    "Niagara"
+  ],
+    longDescription:
+  "Battle Blaster is a 3D tank combat game developed in Unreal Engine 5 using C++ and Blueprints. Players control a tank to engage AI-powered enemy towers through a complete combat system featuring turret aiming, projectile firing, health and damage mechanics, destruction effects, and game state management. The project implements modular gameplay architecture using object-oriented programming, reusable health components, timers for enemy attack behavior, cursor-based line tracing, turret interpolation for smooth targeting, and Game Instance for state handling. Visual feedback was enhanced using Niagara particle effects, camera shake, and UI integration. Throughout development, debugging gameplay issues such as projectile targeting and interaction logic strengthened my understanding of scalable gameplay systems, real-time debugging, and Unreal Engine's C++ architecture.",
+    liveUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7441876497700827137/",
+  },
+    {
+    id: 5,
+    title: "Shooter Sam",
+    description:
+      "AI-powered third-person shooter built in Unreal Engine 5 using C++, featuring enemy AI, combat mechanics, animation systems, Niagara VFX, and gameplay programming.",
+    image:
+      "https://media.fab.com/image_previews/gallery_images/f027c214-f9f1-4b42-8bf4-b115bf4744c9/4a75e699-18c2-4250-b3e3-7df991e5642b.jpg",
+    technologies: [ "Unreal Engine 5",
+    "Visual Studio 2022",
+    "C++",
+    "Behavior Trees",
+    "Blackboards",
+    "Niagara",
+    "Git"],
+    longDescription:
+"Shooter Sam is an AI-powered third-person shooter developed in Unreal Engine 5 using C++. The project features intelligent enemy AI built with Behavior Trees and Blackboards, implementing patrol, chase, investigate, and return behaviors using Line of Sight detection. Core gameplay systems include bullet line-trace shooting, health and damage mechanics, Animation Blueprints, Blend Spaces, and HUD integration. Niagara VFX and Sound Cues were used to enhance visual and audio feedback, while gameplay logic was designed using object-oriented programming principles and modular C++ architecture. The project also involved debugging packaged builds, shader cooking, and optimization workflows to deliver a polished gameplay experience.",
+    liveUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7464697223080067072/",
+  },
   // {
   //   id: 4,
   //   title: "HealthCare+",

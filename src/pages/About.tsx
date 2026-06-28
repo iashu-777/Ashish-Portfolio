@@ -65,13 +65,19 @@ const About = () => {
     },
     certifications: [
       {
-        name: "Programming in Python",
-        issuer: "GUVI HCL",
-        year: "2025",
+        name: "Unreal Engine 5 C++ Game Development",
+        issuer: "Udemy",
+        year: "2026",
       },
+     
       {
         name: "PBEL Equivalent to Virtual Internship AI",
         issuer: "IBM",
+        year: "2025",
+      },
+       {
+        name: "Programming in Python",
+        issuer: "GUVI HCL",
         year: "2025",
       },
     ],

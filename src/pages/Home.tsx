@@ -59,7 +59,7 @@ const Home = () => {
             </motion.h1>
           </div>
           <p className="text-lg md:text-xl text-muted-foreground mb-6">
-  I'm a 3rd-year Computer Science student exploring Software Engineering
+  I'm a 4th-year Computer Science student exploring Software Engineering
   through problem solving, C++, and Competitive Programming.
 </p>
 <p className="text-md md:text-lg text-muted-foreground mb-8">
