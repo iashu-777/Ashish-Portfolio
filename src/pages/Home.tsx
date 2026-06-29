@@ -53,7 +53,7 @@ const Home = () => {
               <div className="block">
                 <span className="inline-block mr-2">I make things</span>
                 <ContainerTextFlip
-                  words={["beautiful", "modern", "scalable", "innovative"]}
+                  words={["interactive", "modern", "scalable", "innovative"]}
                 />
               </div>
             </motion.h1>

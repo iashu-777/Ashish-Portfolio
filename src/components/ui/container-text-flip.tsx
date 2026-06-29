@@ -19,7 +19,7 @@ export interface ContainerTextFlipProps {
 }
 
 export function ContainerTextFlip({
-  words = ["better", "modern", "beautiful", "awesome"],
+  words = ["better", "modern", "interactive", "awesome"],
   interval = 3000,
   className,
   textClassName,
