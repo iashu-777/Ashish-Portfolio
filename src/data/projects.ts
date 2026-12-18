@@ -21,7 +21,7 @@ export const projects: Project[] = [
   technologies: ["Node.js", "Express.js", "MongoDB", "WebSockets", "JavaScript","React.js","Stockfish"],
   longDescription:
     "Developed a full-stack real-time multiplayer chess application using Node.js, Express, MongoDB, and WebSockets. Implemented authenticated user sessions and persistent game-state recovery, allowing players to reconnect without losing progress. Integrated the Stockfish engine (depth up to 20) to enable AI gameplay and advanced move analysis. Designed backend logic to handle concurrent matches efficiently while maintaining low-latency move synchronization.",
-  liveUrl: "https://prismatic-lamington-297b85.netlify.app/",
+  liveUrl: "https://ashishkumargupta.xyz/chess",
   featured: true,
 },
 
